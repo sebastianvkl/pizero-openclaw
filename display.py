@@ -718,7 +718,7 @@ class Display:
         now = datetime.now()
 
         # Large clock
-        time_str = now.strftime("%H:%M")
+        time_str = now.strftime("%I:%M %p").lstrip("0")
         tw = self._clock_font.getlength(time_str)
         tx = int((self._width - tw) / 2)
         ty = int(self._height * 0.22)
